@@ -11,10 +11,12 @@ const LA_BASIN_VIEW = {
 };
 
 // Initialize Cesium Viewer using open OpenStreetMap tiles (no Ion token required)
+const osmProvider = new Cesium.OpenStreetMapImageryProvider({
+  url: "https://tile.openstreetmap.org/",
+});
+
 const viewer = new Cesium.Viewer("cesiumContainer", {
-  baseLayer: Cesium.ImageryLayer.fromProviderAsync(
-    Cesium.OpenStreetMapImageryProvider.fromUrl("https://tile.openstreetmap.org/")
-  ),
+  baseLayer: new Cesium.ImageryLayer(osmProvider),
   baseLayerPicker: false,
   geocoder: false,
   homeButton: false,
