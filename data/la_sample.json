@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "region": "Los Angeles Basin Testbed",
+  "source": "Project Enceladus Reference Fixture",
+  "events": [
+    {
+      "id": "enc-la-001",
+      "title": "2 km SSW of Downtown Los Angeles (Puente Hills Thrust)",
+      "magnitude": 4.6,
+      "depthKm": 11.2,
+      "timestamp": 1735689600000,
+      "basinZone": "Central LA Alluvial Basin (Soft Soil)",
+      "coordinates": {
+        "lon": -118.2512,
+        "lat": 34.0315
+      }
+    },
+    {
+      "id": "enc-la-002",
+      "title": "3 km NE of Inglewood (Newport-Inglewood Fault Zone)",
+      "magnitude": 5.2,
+      "depthKm": 9.8,
+      "timestamp": 1735693200000,
+      "basinZone": "Westside Sedimentary Trough",
+      "coordinates": {
+        "lon": -118.3341,
+        "lat": 33.9784
+      }
+    },
+    {
+      "id": "enc-la-003",
+      "title": "4 km NW of Whittier Narrows",
+      "magnitude": 3.8,
+      "depthKm": 14.5,
+      "timestamp": 1735696800000,
+      "basinZone": "San Gabriel Valley Margin",
+      "coordinates": {
+        "lon": -118.0689,
+        "lat": 34.0211
+      }
+    },
+    {
+      "id": "enc-la-004",
+      "title": "5 km S of Santa Monica Bay",
+      "magnitude": 3.1,
+      "depthKm": 8.4,
+      "timestamp": 1735700400000,
+      "basinZone": "Coastal Shelf",
+      "coordinates": {
+        "lon": -118.512,
+        "lat": 33.968
+      }
+    },
+    {
+      "id": "enc-la-005",
+      "title": "2 km N of Sylmar (San Fernando Fault Zone)",
+      "magnitude": 4.1,
+      "depthKm": 12.7,
+      "timestamp": 1735704000000,
+      "basinZone": "San Fernando Valley Alluvium",
+      "coordinates": {
+        "lon": -118.4488,
+        "lat": 34.3259
+      }
+    }
+  ]
+}
